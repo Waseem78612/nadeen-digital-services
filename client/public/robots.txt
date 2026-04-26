@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Block auth and private pages from indexing
+Disallow: /login
+Disallow: /register
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /api/
+
+# Block reset/change password (legacy)
+Disallow: /forgot-password
+Disallow: /reset-password
+
+# Sitemap
+Sitemap: https://nadeemdigital.pk/sitemap.xml
+
+# Crawl delay (be nice to servers)
+Crawl-delay: 10
